@@ -20,4 +20,4 @@ Exemple :
 
 A = [5,7,9]  
 B = [6,7,3]  
-Résultat = "Alternant A"
+Résultat = "Égalité"
